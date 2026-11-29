@@ -20,7 +20,7 @@ Read `references/templates.md` before drafting and
 |---|---|---|
 | Document type | chosen from the conversation and stated in one line (see "Pick the type") | the user names one |
 | Where it is stored | `~/.claude/design-docs/<project>/<YYYY-MM-DD>-<slug>.md`, never inside a repo | the user names a path |
-| `<project>` | the name of the git root folder, or of the current folder outside git; `personal` when the topic has nothing to do with the folder | the user names one |
+| `<project>` | the name of the main repository's folder (inside a git worktree: the repository the worktree belongs to, the parent of `git rev-parse --path-format=absolute --git-common-dir`, never the worktree's own folder), or of the current folder outside git; `personal` when the topic has nothing to do with the folder | the user names one |
 | Template | the plain ones in `references/templates.md` | the user gives a template, or the project already has documents of that type: follow their format |
 | Publishing | not published; the file path is the result | the user asks to share it: a private page with the Artifact tool |
 | Language | English or Spanish, picked as in "Language" | the user asks for the other one |
