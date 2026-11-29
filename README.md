@@ -21,6 +21,13 @@ tickets or code.
   [system-map](https://github.com/milenkotomic/system-map) plugin installed,
   a design doc or RFC gets a diagram of the parts, an exchange, a state
   machine or a data shape, stored next to the document.
+- **Try it when talking cannot settle it**: with the
+  [prototype](https://github.com/milenkotomic/prototype) plugin installed, it
+  suggests a prototype for a question that stays open, and the verdict you
+  bring back turns that `Open` line into `Decided`.
+- **It reads earlier refactor decisions**: what an
+  [architecture-review](https://github.com/milenkotomic/architecture-review)
+  already settled for the project is not asked again.
 - **A reader check**: a fresh subagent reads the draft as a reviewer who was
   not in the conversation, before you see it.
 - **A review round**: comments are worked back in, each one accepted, declined

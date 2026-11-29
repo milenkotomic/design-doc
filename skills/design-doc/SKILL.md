@@ -38,7 +38,10 @@ file; the date in the name is the date of the first draft.
 ## Explore
 
 1. **Look before asking.** Read what the user pointed at and what it connects
-   to: code, earlier documents, existing ADRs, notes. Never ask what the
+   to: code, earlier documents, existing ADRs, notes, and
+   `~/.claude/architecture-reviews/<project>/decided.md` when it exists (the
+   refactors an `architecture-review` already settled, with the reason).
+   Never ask what the
    project or the conversation already answers, and do not reopen what the
    user already decided.
 2. **Check whether a document is needed.** If the request is a clear task
@@ -74,6 +77,15 @@ file; the date in the name is the date of the first draft.
      what is allowed, invent one concrete situation at the edge of it and ask
      what should happen. Use this when a rule sounds settled but was stated
      in general terms.
+   - Try it when talking cannot settle it. When a question about a state
+     model, a set of rules or a layout is still open after a case or two,
+     and the `prototype` skill is in this session's skill list, say once
+     that a prototype would answer it and name the question it would
+     carry. The user decides; without the skill, or on a no, the question
+     becomes an `Open` line.
+   - A prototype verdict the user brings back (Question, Answer, Keep, Drop)
+     is an answer: use it as `Decided`, and give the prototype file as how
+     it is known.
    - Ground to cover, as territory and not as a questionnaire: why now, what
      success looks like, goals, non-goals, what would make it a failure even
      if it works, what exists today, what they have seen elsewhere, the
@@ -191,7 +203,9 @@ Only when the user asks to share it.
    - **the author's call**: it would change what is proposed. Do not decide
      these. Bring them to the user in one message, most important first.
 4. Edit the file. An `Open` line that got answered becomes `Decided`, with
-   who answered. An `Assumed` line the user confirmed becomes `Decided`.
+   who answered. An `Assumed` line the user confirmed becomes `Decided`. An
+   `Open` line a prototype verdict answered becomes `Decided`, with the
+   prototype file as the source.
 5. Add to the change log at the end of the document: revision number, date,
    and one line per change with the comment that caused it. Increase the
    revision in the header.
