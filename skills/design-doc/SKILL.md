@@ -1,6 +1,6 @@
 ---
 name: design-doc
-description: Think an idea through with the user and end with a document that other people can study and comment on, never with a plan or code. Picks the document type (ADR for one decision, RFC for a proposal that wants comments, design doc for how something will work, storyline for a talk or presentation), asks open questions about the why before offering options, lays out the approaches, writes the document outside the repo with every claim labelled decided, assumed or open, has a fresh reader check it, publishes it as a private page on request, and works review comments back in with a change log. Use when the user says "design doc", "write an RFC", "write an ADR", "let's brainstorm", "let's think this through", "help me design", "storyline for my talk", "outline my presentation", "apply the review comments", and in Spanish "documento de diseño", "escribe un RFC", "escribe un ADR", "hagamos una lluvia de ideas", "pensemos esto", "ayúdame a diseñar", "storyline de la charla", "arma el hilo de la presentación", "aplica los comentarios". Not for a clear task that just needs doing, and not for plans, tickets or implementation.
+description: Think an idea through with the user and end with a document that other people can study and comment on, never with a plan or code. Picks the document type (ADR for one decision, RFC for a proposal that wants comments, design doc for how something will work, storyline for a talk or presentation), asks open questions about the why before offering options, lays out the approaches, writes the document outside the repo with every claim labelled decided, assumed or open, has a fresh reader check it, publishes it as a private page on request, and works review comments back in with a change log. Use, in English or Spanish, when the user asks for a design doc, an RFC, an ADR or a storyline for a talk or presentation, wants to brainstorm or think a design through, or brings review comments to apply to one of these documents. Not for a clear task that just needs doing, and not for plans, tickets or implementation.
 argument-hint: "[topic | adr | rfc | design | storyline | revise <slug> | list]"
 ---
 
@@ -162,7 +162,7 @@ link, measurement). An ADR does not label line by line: it carries one
    beside it so a revision can change it. A picture of how things work today
    is drawn from the code with citations; a picture of the proposal has none,
    and what it shows is still labelled `Decided`, `Assumed` or `Open` in the
-   text under it. Without the skill, use a sketch in text as before.
+   text under it. Without the skill, use a sketch in text.
 6. **Reader check**, for every type except ADR: dispatch a fresh subagent
    with the prompt in `references/reader-check.md`. Tell the user a reader
    will go through it first. Sort what comes back:
